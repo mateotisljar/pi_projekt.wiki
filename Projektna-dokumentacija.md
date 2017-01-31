@@ -6,7 +6,7 @@
 
 Za izradu ovoga projekta, koristili smo vodopadni model što znači da nam za početak nove faze, prethodna mora biti završena. 
 
-![Vodopadni model](https://github.com/foivz/r16011/blob/master/Slike/Vodopadni%20model.png)
+![Vodopadni model](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Vodopadni%20model.png)
 
 # 2. Projektni tim
 
@@ -47,7 +47,7 @@ Prikaz projektnog plana, tablice zaduženja članova, gantograma i novčanog tok
 
 ## 3.1. Projektni plan 
 
-![Projektni plan](https://github.com/foivz/r16011/blob/master/Slike/Projektni%20plan.png)
+![Projektni plan](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Projektni%20plan.png)
 
 Projektni plan nam pokazuje točna zaduženja svakog člana tima i točno trajanje svakog zaduženja. U stupcu "Predecessors" možemo vidjeti za svaki zadatak koji zadatak mu je preduvjet, odnosno koji zadatak se mora završiti kako bi idući zadatak mogao započeti. 
 
@@ -55,26 +55,26 @@ Projektni plan nam pokazuje točna zaduženja svakog člana tima i točno trajan
 
 ### 3.2.1. Petar Crnjak
 
-![Zaduženje Petar Crnjak](https://github.com/foivz/r16011/blob/master/Slike/Petar%20Crnjak.PNG)
+![Zaduženje Petar Crnjak](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Petar%20Crnjak.PNG)
 
 ### 3.2.2. Filip Strunjak
 
-![Zaduzenja Filip Strunjak](https://github.com/foivz/r16011/blob/master/Slike/Filip%20Strunjak.PNG)
+![Zaduzenja Filip Strunjak](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Filip%20Strunjak.PNG)
 
 ### 3.2.3. Mateo Tišljar
 
-![Zaduzenja Mateo Tišljar](https://github.com/foivz/r16011/blob/master/Slike/Mateo%20Ti%C5%A1ljar.PNG)
+![Zaduzenja Mateo Tišljar](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Mateo%20Ti%C5%A1ljar.PNG)
 
 ## 3.3. Gantogram
 
-![Gantogram](https://github.com/foivz/r16011/blob/master/Slike/Gantogram.png)
+![Gantogram](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Gantogram.png)
 
 Na slici iznad možemo vidjeti gantogram koji je također izrađen u programu Microsoft Project 2016. Na gantogramu vidimo tok izrade, te prikaz svakog članova. Na vrhu je prikazana vremenska traka pa također možemo vidjeti koliko neki zadatak traje i koliko cijeli projekt sveukupno traje. 
 
 ## 3.4. Novčani tok i ponuda
 
-![Cash Flow](https://github.com/foivz/r16011/blob/master/Slike/Cash%20Flow.PNG)
+![Cash Flow](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Cash%20Flow.PNG)
 
 Cijena resursa po jedinici vremena (kn/h) iznosi 40,00, odnosno 40 kn/h. Na temelju toga, Microsoft Project je sam izračunao i izradio graf približne cijene vrijednosti resursa i ona iznosi 33 600,00 kn. Na tu cijenu dodaje se profit tima, odnosno tvrtke a taj postotak iznosi 30% što nam daje cijenu od 43 680,00 kn bez PDV-a. S uračunatim PDV-om, ukupna cijena projekta iznosi 54 600,00 kn. Ta cijena se šalje kao ponuda kupcu što možemo vidjeti na sljedećoj slici. 
 
-![Ponuda ZapApp](https://github.com/foivz/r16011/blob/master/Slike/Ponuda%20ZapApp.PNG)
+![Ponuda ZapApp](https://github.com/mateotisljar/pi_projekt/blob/master/Slike/Ponuda%20ZapApp.PNG)
